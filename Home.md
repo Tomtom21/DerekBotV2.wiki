@@ -1,1 +1,1 @@
-Welcome to the DerekBotV2 wiki!
+This is a reference for how to properly setup parts of the bot, and proper testing and deployment processes.
