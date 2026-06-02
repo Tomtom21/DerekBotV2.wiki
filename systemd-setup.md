@@ -20,4 +20,4 @@ WantedBy=multi-user.target
 
 ### 3. Enable and start the new .service file
 `sudo systemctl enable derek-bot.service`
-`sudo systemctl start derek-bot.service`
+`sudo systemctl start derpods.service`
